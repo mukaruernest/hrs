@@ -1,0 +1,22 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.2.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>959a79bd-bd48-4e36-8e85-6adccd0c512c</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\hrs.api\hrs.api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    
+    <PackageReference Include="Aspire.Hosting.Azure.AppContainers" Version="13.2.1" />
+    <PackageReference Include="Aspire.Hosting.Azure.PostgreSQL" Version="13.2.1" />
+    <PackageReference Include="Aspire.Hosting.Azure.Storage" Version="13.2.1" />
+  </ItemGroup>
+
+</Project>
