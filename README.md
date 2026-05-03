@@ -48,4 +48,4 @@ The API includes built-in service defaults to ensure reliability:
 - **Liveness:** Verifies the process is running.
 - **Readiness:** Verifies the API is ready to handle traffic (e.g., database connection is active).
 
-Developed as part of an enterprise-scale HR management vision.
+Developed afor learning purposes.
