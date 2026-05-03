@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "ZfyKCOtIsks=",
+  "dgSpecHash": "RljUEfg2/6g=",
   "success": true,
   "projectFilePath": "D:\\Projects\\HRS\\Backend\\hrs\\src\\HRS.ServiceDefaults\\HRS.ServiceDefaults.csproj",
   "expectedPackageFiles": [
@@ -52,6 +52,18 @@
     "C:\\Users\\EM\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512"
   ],
   "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Exporter.OpenTelemetryProtocol' 1.15.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-4625-4j76-fww9",
+      "projectPath": "D:\\Projects\\HRS\\Backend\\hrs\\src\\HRS.ServiceDefaults\\HRS.ServiceDefaults.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Projects\\HRS\\Backend\\hrs\\src\\HRS.ServiceDefaults\\HRS.ServiceDefaults.csproj",
+      "libraryId": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",

@@ -10,7 +10,6 @@
 using System;
 using System.Reflection;
 
-[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("959a79bd-bd48-4e36-8e85-6adccd0c512c")]
 [assembly: System.Reflection.AssemblyMetadata("dcpclipath", ("C:\\Users\\EM\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.2.0\\tools\\dcp" +
     ".exe"))]
 [assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", ("C:\\Users\\EM\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\13.2.0\\tools\\ext" +
@@ -23,7 +22,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HRS.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a905eb30be9d499cdec807f138f3494167d8c3b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("HRS.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HRS.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
